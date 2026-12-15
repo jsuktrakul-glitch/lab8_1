@@ -2,8 +2,17 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+    char out;
+    if(x == 'A'){
+        out = 'Z'-(x-'A');
+    }else if(x>= 'A' && x <= 'Z'){
+        out = x -1;
+    }else{
+        return '0';
+    }
+    return out;
 }
+
 
 int main(){
 	//Test Case
